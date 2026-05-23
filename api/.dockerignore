@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+best_model_weights-old.h5
+.git
+.gitignore
